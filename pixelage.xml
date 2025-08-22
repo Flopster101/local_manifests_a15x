@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="flopster101"
+            fetch="https://github.com/Flopster101"
+            revision="pixelage-15" />
+    <remote name="los"
+            fetch="https://github.com/LineageOS"
+            revision="lineage-22.2" />
+
+    <!-- device/ -->
+        <!-- samsung/ -->
+        <project path="device/samsung/a15x" name="android_device_samsung_a15x" remote="flopster101" revision="pixelage-15" />
+        <project path="device/samsung/a15x-kernel" name="prebuilts_device_samsung_a15x-kernel" remote="flopster101" revision="pixelage-15" />
+
+        <!-- mediatek/ -->
+        <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="los" revision="lineage-22.2" />
+
+    <!-- vendor/ -->
+        <!-- samsung/ -->
+        <project path="vendor/samsung/a15x" name="android_vendor_samsung_a15x" remote="flopster101" revision="pixelage-15" />
+
+    <!-- hardware/ -->
+        <!-- samsung/ -->
+        <project path="hardware/samsung" name="android_hardware_samsung" remote="los" />
+
+        <!-- mediatek/ -->
+        <project path="hardware/mediatek" name="android_hardware_mediatek" remote="los" />
+</manifest>
